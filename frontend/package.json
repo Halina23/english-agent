@@ -1,0 +1,23 @@
+{
+  "name": "english-agent",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-scripts": "5.0.1",
+    "axios": "^1.7.2",
+    "react-youtube": "^10.1.0",
+    "framer-motion": "^11.2.10",
+    "lucide-react": "^0.383.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "proxy": "http://localhost:8000",
+  "browserslist": {
+    "production": [">0.2%", "not dead"],
+    "development": ["last 1 chrome version"]
+  }
+}
