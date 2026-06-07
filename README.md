@@ -1,4 +1,4 @@
-# 🇺🇸 English Agent — AI English Coach
+# US English Agent — AI English Coach
 
 A full-stack English learning agent focused on **listening**, **conversation**, and **reading** for intermediate (B1/B2) learners. Built with Python, FastAPI, React, and Google Gemini AI.
 
@@ -67,6 +67,3 @@ PORT=3001 npm start
 
 Without `YOUTUBE_API_KEY`, mock/fallback videos are used.
 
----
-
-## Architecture
